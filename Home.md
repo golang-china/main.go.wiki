@@ -25,77 +25,14 @@ Golang 中文翻译汇集众多贡献者的成果, 给 Golang 中文社区提供
 
 # 官方包
 
-汇集日期 2015-07-01
+这些包文档源码汇集在 [golangdoc.translations][] 和 [Go-zh][]. 
 
-## 待翻译
+[golist.json][] 中 Progress 不等于 100 的是待翻译包.
 
-这些包文档源码汇集在 [golangdoc.translations][]
-
-- cmd/addr2line
-- cmd/cgo
-- cmd/cover
-- cmd/dist
-- cmd/fix
-- cmd/go
-- cmd/godoc
-- cmd/gofmt
-- cmd/internal/goobj
-- cmd/internal/objfile
-- cmd/link
-- cmd/nm
-- cmd/objdump
-- cmd/pack
-- cmd/pprof
-- cmd/pprof/internal/commands
-- cmd/pprof/internal/driver
-- cmd/pprof/internal/fetch
-- cmd/pprof/internal/plugin
-- cmd/pprof/internal/profile
-- cmd/pprof/internal/report
-- cmd/pprof/internal/svg
-- cmd/pprof/internal/symbolizer
-- cmd/pprof/internal/symbolz
-- cmd/pprof/internal/tempfile
-- cmd/vet
-- cmd/yacc
-- crypto/dsa
-- crypto/ecdsa
-- crypto/subtle
-- debug/dwarf
-- debug/elf
-- debug/gosym
-- debug/macho
-- debug/pe
-- debug/plan9obj
-- encoding/xml
-- go/build
-- go/doc
-- go/format
-- go/parser
-- go/printer
-- go/scanner
-- golang.org/x/image/draw
-- golang.org/x/image/math/f32
-- golang.org/x/image/math/f64
-- golang.org/x/image/riff
-- golang.org/x/image/tiff/lzw
-- golang.org/x/image/vp8
-- golang.org/x/image/vp8l
-- golang.org/x/image/webp/nycbcra
-- hash
-- hash/crc64
-- log/syslog
-- mime/internal/quotedprintable
-- net/http/httputil
-- regexp/syntax
-- testing
-- testing/iotest
-- testing/quick
-- text/scanner
-- text/template/parse
 
 [Go-zh]: https://github.com/Go-zh/go
 [Golang-China]: https://github.com/golang-china
 [Issues]: https://github.com/golang-china/golang-china.github.com
 [golangdoc.translations]: https://github.com/golang-china/golangdoc.translations
 [CONTRIBUTORS]: https://github.com/golang-china/golangdoc.translations/blob/master/CONTRIBUTORS.md
+[golist.json]: https://github.com/golang-china/golangdoc.translations/blob/master/golist.json
