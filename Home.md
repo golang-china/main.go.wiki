@@ -6,7 +6,7 @@ Golang 中文翻译汇集众多贡献者的成果, 给 Golang 中文社区提供
 
 这里推荐两个 GitHub 翻译汇集组织:
 
-- [Go-zh][] 直接基于源代码全方位翻译官方资料
+- [Go-zh][Go.new] 直接基于源代码全方位翻译官方资料
 - [Golang-China][] 基于 GoDoc 翻译包文档, 其它基于源代码翻译
 
 两个项目只是方式有所差别, 目的是一致的, 并资料共享.
@@ -25,11 +25,11 @@ Golang 中文翻译汇集众多贡献者的成果, 给 Golang 中文社区提供
 
 # 官方包
 
-这些包文档源码汇集在 [golangdoc.translations][] 和 [Go-zh][]. 
+这些包文档源码汇集在 [golangdoc.translations][] 和 [Go-zh][Go.new]. 
 
 [golist.json][] 中 Progress 不等于 100 的是待翻译包.
 
-
+[Go.new]: https://github.com/OlingCat/Go.new
 [Go-zh]: https://github.com/Go-zh/go
 [Golang-China]: https://github.com/golang-china
 [Issues]: https://github.com/golang-china/golang-china.github.com
